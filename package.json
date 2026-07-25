@@ -1,0 +1,29 @@
+{
+  "name": "page-pulse",
+  "version": "1.0.0",
+  "description": "Production-grade URL audit service — Digital Heroes SDE task",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "jest --coverage",
+    "lint": "node -e \"console.log('lint placeholder — add eslint if desired')\""
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-html-parser": "^6.1.13",
+    "pino": "^9.3.2",
+    "pino-http": "^10.2.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nock": "^13.5.4",
+    "supertest": "^7.0.0",
+    "undici": "^8.9.0"
+  }
+}
